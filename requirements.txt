@@ -1,0 +1,5 @@
+Langchain
+Langchain-openai
+Langchain-core
+Langchain-azure-ai
+python-dotenv
